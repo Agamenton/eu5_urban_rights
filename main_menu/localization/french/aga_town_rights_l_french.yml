@@ -752,165 +752,164 @@
  aga_tr_city_havana: "Bastion de la Tierra Firme"
  aga_tr_city_havana_desc: "Le port de La Havane abrite les flottes de trésors espagnoles avant leur longue traversée vers la métropole ; ses fortifications et ses escadrons de patrouille constituent le rempart le plus important des Caraïbes contre les corsaires et les privateers. Aucun capitaine pirate ne navigue dans ces eaux sans avoir d'abord pris la mesure de la puissance de feu de La Havane."
 
- # TODO: implement
- # # =============================================================
- # # AFRICA
- # # =============================================================
- # aga_tr_afr_swahili_stone_town: "Stone Town Charter"
- # aga_tr_afr_swahili_stone_town_desc: "The merchant families of the Swahili coast built their houses of cut coral rag and lime, a costly material that set the stone town apart from the mud-and-thatch settlements around it. Granting this right recognizes the town's wealthy trading houses and lets them turn monsoon commerce into lasting civic grandeur."
- # 
- # aga_tr_afr_hausa_birni: "Birni Walled City"
- # aga_tr_afr_hausa_birni_desc: "A birni is a Hausa city enclosed by great earthen walls, within which the ruler, the market, and the craftsmen all lived under a single body of law. This right formalizes the town's ramparts and its market regulations, making it a secure and orderly center for the trade of the Sahel."
- # 
- # aga_tr_afr_saltroute: "Saharan Salt Depot"
- # aga_tr_afr_saltroute_desc: "Salt cut in heavy slabs from the desert pans of Taghaza and Taoudenni was carried south by camel caravan and traded for gold and slaves. This right establishes the town as a depot where the caravans unload, rest, and sell their cargo, enriching those who control the salt route."
- # 
- # # =============================================================
- # # GENERIC
- # # =============================================================
- # aga_tr_gen_coffeehouse: "Coffeehouse Culture"
- # aga_tr_gen_coffeehouse_desc: "From the qahveh khaneh of Constantinople and Cairo to the coffeehouses of London and Amsterdam, these establishments became places where merchants struck deals, scholars argued, and news passed from table to table. This right makes the town a hub of conversation and information, strengthening its commerce and intellectual life."
- # 
+ # =============================================================
+ # AFRICA
+ # =============================================================
+ aga_tr_afr_swahili_stone_town: "Charte de Stone Town"
+ aga_tr_afr_swahili_stone_town_desc: "Les familles de marchands de la côte swahilie ont construit leurs maisons en corail taillé et en chaux, un matériau coûteux qui distinguait la ville de pierre des habitations en terre et en chaume qui l'entouraient. L'octroi de ce droit reconnaît la richesse des maisons de commerce de la ville et leur permet de transformer le commerce de la mousson en une grandeur civique durable."
+
+ aga_tr_afr_hausa_birni: "Ville fortifiée de Birni"
+ aga_tr_afr_hausa_birni_desc: "Un birni est une ville haoussa entourée de grands remparts de terre, à l’intérieur desquels le souverain, le marché et les artisans vivaient tous sous un même code juridique. Ce droit officialise les remparts de la ville et ses réglementations commerciales, en faisant un centre sûr et ordonné pour le commerce du Sahel."
+
+ aga_tr_afr_saltroute: "Dépôt de sel saharien"
+ aga_tr_afr_saltroute_desc: "Le sel, extrait en lourdes plaques des salines désertiques de Taghaza et de Taoudenni, était transporté vers le sud par des caravanes de chameaux et échangé contre de l’or et des esclaves. Ce droit établit la ville comme un dépôt où les caravanes déchargent, se reposent et vendent leur cargaison, enrichissant ainsi ceux qui contrôlent la route du sel."
+
+ # =============================================================
+ # GENERIC
+ # =============================================================
+ aga_tr_gen_coffeehouse: "La culture des cafés"
+ aga_tr_gen_coffeehouse_desc: "Des qahveh khaneh de Constantinople et du Caire aux cafés de Londres et d’Amsterdam, ces établissements sont devenus des lieux où les marchands concluaient des affaires, où les érudits débattaient et où les nouvelles circulaient de table en table. Ce droit fait de la ville un carrefour de conversations et d’informations, renforçant ainsi son commerce et sa vie intellectuelle."
+
  # =============================================================
  # HOLY ROMAN EMPIRE / GERMANY
  # =============================================================
- aga_tr_city_cologne: "Stapelrecht of the Rhine"
- aga_tr_city_cologne_desc: "Cologne held the right of staple, compelling merchants who traveled the Rhine to unload their goods and offer them for sale before continuing on their way. The city also drew pilgrims in great numbers to the shrine of the Three Kings, whose relics the cathedral had received from Milan."
+ aga_tr_city_cologne: "Le droit de staple du Rhin"
+ aga_tr_city_cologne_desc: "Cologne détenait le droit de staple, obligeant les marchands qui voyageaient sur le Rhin à décharger leurs marchandises et à les mettre en vente avant de poursuivre leur route. La ville attirait également de nombreux pèlerins vers le sanctuaire des Rois Mages, dont la cathédrale avait reçu les reliques de Milan."
 
- aga_tr_city_mainz: "Gutenberg's Workshop"
- aga_tr_city_mainz_desc: "In Mainz, Johannes Gutenberg combined a metal-casting press with movable type, and within a generation printed books had spread across Europe from the city's workshops. This right marks Mainz as the cradle of printing, giving it an early lead in the production of books and the spread of literacy."
+ aga_tr_city_mainz: "L’atelier de Gutenberg"
+ aga_tr_city_mainz_desc: "À Mayence, Johannes Gutenberg a combiné une presse à couler le métal avec des caractères mobiles, et en l’espace d’une génération, les livres imprimés se sont répandus à travers l’Europe depuis les ateliers de la ville. Ce droit fait de Mayence le berceau de l’imprimerie, lui conférant une longueur d’avance dans la production de livres et la diffusion de l’alphabétisation."
 
- aga_tr_city_leipzig: "Imperial Trade Fair"
- aga_tr_city_leipzig_desc: "Leipzig's fairs grew into some of the most important in Central Europe, and the Emperor confirmed their privilege while forbidding rival markets within a wide radius around the city. This right grants the town an imperial fair, concentrating the trade of the surrounding lands in its streets."
+ aga_tr_city_leipzig: "Foire impériale"
+ aga_tr_city_leipzig_desc: "Les foires de Leipzig sont devenues parmi les plus importantes d’Europe centrale, et l’empereur a confirmé leur privilège tout en interdisant les marchés concurrents dans un large périmètre autour de la ville. Ce droit confère à la ville le statut de foire impériale, concentrant dans ses rues le commerce des terres environnantes."
 
- aga_tr_city_frankfurt: "Coronation and Fair City"
- aga_tr_city_frankfurt_desc: "The Golden Bull named Frankfurt as the place where the electors chose the King of the Romans, and its great fairs made it a center of trade and finance in the Empire. This right ties the town to the machinery of imperial politics while sustaining its merchant wealth."
+ aga_tr_city_frankfurt: "Ville de couronnement et de foires"
+ aga_tr_city_frankfurt_desc: "La Bulle d’or désignait Francfort comme le lieu où les électeurs choisissaient le roi des Romains, et ses grandes foires en firent un centre du commerce et de la finance au sein de l’Empire. Ce droit lie la ville aux rouages de la politique impériale tout en préservant sa richesse marchande."
 
- aga_tr_city_aachen: "Charlemagne's Throne"
- aga_tr_city_aachen_desc: "Aachen was the favored seat of Charlemagne, and for centuries the kings of the Romans were crowned upon his marble throne in the Palatine Chapel. This right makes the town a sacred seat of imperial legitimacy, drawing pilgrims and lending prestige to any ruler crowned within its walls."
+ aga_tr_city_aachen: "Le trône de Charlemagne"
+ aga_tr_city_aachen_desc: "Aix-la-Chapelle était le siège de prédilection de Charlemagne, et pendant des siècles, les rois des Romains ont été couronnés sur son trône de marbre dans la chapelle palatine. Ce privilège fait de la ville un lieu sacré de légitimité impériale, attirant les pèlerins et conférant du prestige à tout souverain couronné entre ses murs."
 
- aga_tr_city_salzburg: "Prince-Archbishop's Salt Mines"
- aga_tr_city_salzburg_desc: "The prince-archbishops of Salzburg governed their territory as both bishops and secular rulers, and the salt mines of the surrounding Alps paid for their palaces, armies, and churches. This right places the town's salt wealth in the hands of a Church lord, funding both his government and his piety."
+ aga_tr_city_salzburg: "Les mines de sel du prince-archevêque"
+ aga_tr_city_salzburg_desc: "Les princes-archevêques de Salzbourg gouvernaient leur territoire à la fois en tant qu’évêques et souverains laïques, et les mines de sel des Alpes environnantes finançaient leurs palais, leurs armées et leurs églises. Ce droit place la richesse salinière de la ville entre les mains d’un seigneur ecclésiastique, finançant à la fois son gouvernement et sa piété."
 
  # =============================================================
  # FRANCE
  # =============================================================
- aga_tr_city_lyon: "Lyon Fairs and Silk Looms"
- aga_tr_city_lyon_desc: "Lyon's fairs became a center of international banking, where Italian financiers lent to kings, while the crown encouraged a silk industry in the city through privileges and monopolies. This right grants the town the commercial and financial standing needed to rival the great fair cities of the realm."
+ aga_tr_city_lyon: "Les foires de Lyon et les métiers à tisser la soie"
+ aga_tr_city_lyon_desc: "Les foires de Lyon devinrent un centre bancaire international, où des financiers italiens prêtaient aux rois, tandis que la couronne encourageait l’industrie de la soie dans la ville par le biais de privilèges et de monopoles. Ce droit confère à la ville le rayonnement commercial et financier nécessaire pour rivaliser avec les grandes villes de foire du royaume."
 
- aga_tr_city_montpellier: "School of Medicine"
- aga_tr_city_montpellier_desc: "Montpellier's medical faculty drew on Arabic, Jewish, and classical learning to become one of the leading centers of medical study in medieval Europe. Graduates of the school served at courts and in cities across the continent, spreading the town's reputation for learning."
-
+ aga_tr_city_montpellier: "École de médecine"
+ aga_tr_city_montpellier_desc: "La faculté de médecine de Montpellier s'est inspirée des savoirs arabes, juifs et classiques pour devenir l'un des principaux centres d'études médicales de l'Europe médiévale. Les diplômés de cette école exerçaient à la cour et dans les villes de tout le continent, contribuant ainsi à répandre la réputation de la ville en matière d'érudition."
+ 
  # =============================================================
  # LOW COUNTRIES
  # =============================================================
- aga_tr_city_ghent: "Rebellious Guild Republic"
- aga_tr_city_ghent_desc: "The weavers' guilds of Ghent grew so wealthy and numerous that they could challenge counts and dukes, and the city rose in revolt again and again to defend its privileges. This right gives the town great wealth from its cloth trade, but its powerful guilds will not easily accept rule from above."
-
+ aga_tr_city_ghent: "République des corporations rebelles"
+ aga_tr_city_ghent_desc: "Les corporations de tisserands de Gand devinrent si riches et si nombreuses qu’elles purent défier comtes et ducs, et la ville se souleva à maintes reprises pour défendre ses privilèges. Ce droit procure à la ville une grande richesse grâce à son commerce de tissus, mais ses puissantes corporations n’acceptent pas facilement d’être dirigées d’en haut."
+ 
  # =============================================================
  # IBERIA
  # =============================================================
  aga_tr_city_barcelona: "Consolat de Mar"
- aga_tr_city_barcelona_desc: "The Consolat de Mar was a maritime court that settled disputes between merchants and sailors, and its code of sea law was adopted by ports across the Mediterranean. This right gives the town a respected body of commercial law, drawing traders who value predictable justice."
+ aga_tr_city_barcelona_desc: "Le Consolat de Mar était un tribunal maritime chargé de régler les litiges entre marchands et marins, et son code de droit maritime fut adopté par les ports de toute la Méditerranée. Ce droit confère à la ville un corpus de droit commercial respecté, attirant des commerçants qui apprécient une justice prévisible."
 
  aga_tr_city_valencia: "Llotja de la Seda"
- aga_tr_city_valencia_desc: "Valencia's silk exchange was housed in a magnificent Gothic hall where merchants traded silk and settled accounts, backed by a municipal bank. This right establishes the town as a center of silk commerce and Mediterranean finance."
+ aga_tr_city_valencia_desc: "La bourse de la soie de Valence était installée dans une magnifique salle gothique où les marchands négociaient la soie et réglaient leurs comptes, avec le soutien d’une banque municipale. Ce privilège a fait de la ville un centre du commerce de la soie et de la finance méditerranéenne."
 
- aga_tr_city_cordoba: "Mosque-Cathedral and Leather"
- aga_tr_city_cordoba_desc: "Once the capital of the Umayyad caliphate in Iberia, Córdoba retained its great mosque, its tradition of learning, and its craftsmen, whose finely worked leather was prized across Europe. This right preserves the legacy of the old caliphal city and the trade built upon it."
+ aga_tr_city_cordoba: "Mosquée-cathédrale et cuir"
+ aga_tr_city_cordoba_desc: "Autrefois capitale du califat omeyyade en péninsule ibérique, Cordoue a conservé sa grande mosquée, sa tradition d’enseignement et ses artisans, dont le cuir finement travaillé était très prisé dans toute l’Europe. Ce droit préserve l’héritage de l’ancienne cité califale et du commerce qui s’est développé autour d’elle."
 
- aga_tr_city_cordoba_muslim: "Mosque of the Caliphs and Leather"
- aga_tr_city_cordoba_muslim_desc: "Once the capital of the Umayyad caliphate in Iberia, Córdoba kept its great mosque, its libraries and its schools, and its craftsmen produced finely worked leather prized across the Mediterranean. Under Muslim rule the city remains a center of learning and worship, and its legacy as the seat of the caliphs lends prestige to its rulers."
+ aga_tr_city_cordoba_muslim: "La mosquée des califes et du cuir"
+ aga_tr_city_cordoba_muslim_desc: "Autrefois capitale du califat omeyyade en Ibérie, Cordoue a conservé sa grande mosquée, ses bibliothèques et ses écoles, et ses artisans produisaient un cuir finement travaillé, très prisé dans toute la Méditerranée. Sous la domination musulmane, la ville est restée un centre d’enseignement et de culte, et son héritage en tant que siège des califes confère un prestige à ses dirigeants."
 
- aga_tr_city_cordoba_christian: "Mosque-Cathedral and Leather"
- aga_tr_city_cordoba_christian_desc: "After the Christian conquest, the great mosque of Córdoba was consecrated as a cathedral, and the city's leatherworkers continued to supply the cordovan leather that Europe valued so highly. Under Christian rule the town balances the memory of its caliphal past against the needs of a new faith, and its trade and craft endure."
+ aga_tr_city_cordoba_christian: "Mosquée-cathédrale et cuir"
+ aga_tr_city_cordoba_christian_desc: "Après la conquête chrétienne, la grande mosquée de Cordoue fut consacrée cathédrale, et les maroquiniers de la ville continuèrent à fournir le cuir cordouan tant prisé en Europe. Sous la domination chrétienne, la ville concilie la mémoire de son passé califal avec les exigences d’une nouvelle foi, tandis que son commerce et son artisanat perdurent."
 
- aga_tr_city_santiago_compostela: "Camino de Santiago"
- aga_tr_city_santiago_compostela_desc: "Pilgrims from across Christendom walked the roads to Santiago de Compostela to venerate the relics of Saint James, creating a network of hospices, bridges, and market towns along the way. This right makes the town the destination of that great pilgrimage, strengthening the faith of the realm and enriching those who serve the travelers."
+ aga_tr_city_santiago_compostela: "Chemin de Saint-Jacques"
+ aga_tr_city_santiago_compostela_desc: "Des pèlerins venus de toute la chrétienté empruntaient les routes menant à Saint-Jacques-de-Compostelle pour vénérer les reliques de saint Jacques, créant ainsi un réseau d’hospices, de ponts et de bourgs le long du chemin. Ce droit fait de la ville la destination de ce grand pèlerinage, renforçant la foi du royaume et enrichissant ceux qui sont au service des voyageurs."
 
  # =============================================================
  # BRITISH ISLES
  # =============================================================
- aga_tr_city_oxford: "Oxford Colleges"
- aga_tr_city_oxford_desc: "Oxford's colleges grew around the schools that gathered scholars from across England and beyond, forming a self-governing community of learning with its own privileges. This right makes the town an intellectual center whose graduates shape the church, the law, and the court."
+ aga_tr_city_oxford: "Les collèges d’Oxford"
+ aga_tr_city_oxford_desc: "Les collèges d’Oxford se sont développés autour des écoles qui rassemblaient des érudits venus de toute l’Angleterre et d’ailleurs, formant ainsi une communauté d’apprentissage autonome dotée de ses propres privilèges. Ce statut fait de la ville un centre intellectuel dont les diplômés façonnent l’Église, le droit et la cour."
 
- aga_tr_city_york: "Northern Capital"
- aga_tr_city_york_desc: "York was the seat of an archbishop, a major center of the wool trade, and the natural capital of the north of England, where royal authority was exercised through councils and officials. This right establishes the city as a base of power for the northern realm, supported by its Minster and its merchants."
+ aga_tr_city_york: "Capitale du Nord"
+ aga_tr_city_york_desc: "York était le siège d’un archevêque, un centre majeur du commerce de la laine et la capitale naturelle du nord de l’Angleterre, où l’autorité royale s’exerçait par l’intermédiaire de conseils et de fonctionnaires. Ce statut fait de la ville un bastion du pouvoir pour le royaume du Nord, soutenu par sa cathédrale et ses marchands."
 
  # =============================================================
  # SCANDINAVIA / BALTIC
  # =============================================================
- aga_tr_city_visby: "Gotland Merchant Republic"
- aga_tr_city_visby_desc: "Visby was a rich merchant town on the island of Gotland, where German and Gotlandic traders built stone warehouses and churches and dominated the early Baltic trade. This right captures its brief golden age, though pirates and rival powers will in time strip the town of its prosperity."
+ aga_tr_city_visby: "République marchande de Gotland"
+ aga_tr_city_visby_desc: "Visby était une riche ville marchande située sur l’île de Gotland, où des commerçants allemands et gotlandais construisirent des entrepôts en pierre et des églises, et dominèrent les débuts du commerce balte. Ce droit retrace son bref âge d’or, même si les pirates et les puissances rivales finiront par priver la ville de sa prospérité."
 
- aga_tr_city_riga: "Livonian Staple"
- aga_tr_city_riga_desc: "Riga controlled the mouth of the Daugava and served as the gateway through which wax, furs, and grain from Russia reached the Hanseatic markets of the Baltic. This right grants the town a staple privilege over that trade, making it a point through which goods must pass."
+ aga_tr_city_riga: "Monopole de Livonie"
+ aga_tr_city_riga_desc: "Riga contrôlait l’embouchure de la Daugava et servait de porte d’entrée par laquelle la cire, les fourrures et les céréales en provenance de Russie parvenaient aux marchés hanséatiques de la Baltique. Ce droit accorde à la ville un privilège de monopole sur ce commerce, faisant d’elle un point de passage obligé pour les marchandises."
 
- aga_tr_city_stockholm: "Gateway to the Mälaren"
- aga_tr_city_stockholm_desc: "Stockholm stands at the outlet of Lake Mälaren, where the copper and iron of central Sweden were brought down to be shipped across the Baltic. This right makes the town the hub of the Swedish crown's metal trade, binding the interior's mines to the sea."
+ aga_tr_city_stockholm: "Porte d’entrée du lac Mälaren"
+ aga_tr_city_stockholm_desc: "Stockholm se dresse à l’embouchure du lac Mälaren, où le cuivre et le fer provenant du centre de la Suède étaient acheminés pour être expédiés à travers la mer Baltique. Ce privilège fait de la ville la plaque tournante du commerce des métaux de la couronne suédoise, reliant les mines de l’intérieur des terres à la mer."
 
- aga_tr_city_kobenhavn: "Øresund Toll Fortress"
- aga_tr_city_kobenhavn_desc: "The Danish crown claimed the right to tax every ship passing through the Sound between the North Sea and the Baltic, and its fortresses and fleet enforced that claim. This right gives the town the means to collect those dues and a naval base from which to defend them."
+ aga_tr_city_kobenhavn: "La forteresse du péage de l’Øresund"
+ aga_tr_city_kobenhavn_desc: "La couronne danoise revendiquait le droit de percevoir un péage sur chaque navire traversant l’Øresund entre la mer du Nord et la mer Baltique, et ses forteresses ainsi que sa flotte faisaient respecter cette revendication. Ce droit confère à la ville les moyens de percevoir ces droits ainsi qu’une base navale à partir de laquelle les défendre."
 
  # =============================================================
  # POLAND-LITHUANIA
  # =============================================================
- aga_tr_city_krakow: "Wieliczka Salt and Jagiellonian University"
- aga_tr_city_krakow_desc: "Kraków drew wealth from the royal salt mines at nearby Wieliczka and prestige from its university, which educated scholars, clerics, and officials for the kingdom. This right ties together the town's mineral revenue and its academic reputation."
+ aga_tr_city_krakow: "La mine de sel de Wieliczka et l’université Jagellonne"
+ aga_tr_city_krakow_desc: "Cracovie tirait sa richesse des mines de sel royales situées à Wieliczka, non loin de là, et son prestige de son université, qui formait des érudits, des ecclésiastiques et des fonctionnaires pour le royaume. Ce lien unit les revenus miniers de la ville et sa réputation académique."
 
- aga_tr_city_lviv: "Meeting of Armenian and Latin Quarters"
- aga_tr_city_lviv_desc: "Lviv was home to Latin, Armenian, Ruthenian, and Jewish communities, each with its own quarter, church, and courts, and together they made the city a crossroads between East and West. This right recognizes that plurality of law and faith, drawing merchants from many lands to its markets."
+ aga_tr_city_lviv: "Rencontre entre les quartiers arménien et latin"
+ aga_tr_city_lviv_desc: "Lviv abritait des communautés latines, arméniennes, ruthènes et juives, chacune disposant de son propre quartier, de son église et de ses tribunaux ; ensemble, elles faisaient de la ville un carrefour entre l’Orient et l’Occident. Ce droit reconnaît cette pluralité de lois et de croyances, attirant sur ses marchés des marchands venus de nombreux pays."
 
  # =============================================================
  # GREECE
  # =============================================================
- aga_tr_city_athens: "Grant of Restoration"
- aga_tr_city_athens_desc: "Athens had shrunk from a great city into a modest town beneath the Acropolis, its temples crumbling and its streets half empty. This grant authorizes the repair of its monuments, the resettlement of its quarters, and the revival of its markets, turning the memory of classical glory into a foundation for renewed prosperity."
+ aga_tr_city_athens: "Subvention pour la restauration"
+ aga_tr_city_athens_desc: "Athènes, autrefois grande cité, n'était plus qu'une modeste ville nichée au pied de l'Acropole, avec ses temples en ruines et ses rues à moitié désertes. Cette subvention autorise la restauration de ses monuments, la revitalisation de ses quartiers et la relance de ses marchés, transformant ainsi le souvenir de sa gloire classique en un tremplin vers une prospérité renouvelée."
 
  # =============================================================
  # MIDDLE EAST / NORTH AFRICA
  # =============================================================
- aga_tr_city_konya_muslim: "Mevlevi Lodge"
- aga_tr_city_konya_muslim_desc: "Konya was the home of Rumi and the Mevlevi Sufi order, whose lodge and tomb drew pilgrims, poets, and seekers from across the Islamic world. This right makes the town a center of mystical devotion, sustained by the travelers who come to honor its saints."
+ aga_tr_city_konya_muslim: "Loge des Mevlevis"
+ aga_tr_city_konya_muslim_desc: "Konya était la ville natale de Rumi et de l’ordre soufi des Mevlevis, dont la loge et le tombeau attiraient des pèlerins, des poètes et des chercheurs venus de tout le monde islamique. Cela fait de la ville un centre de dévotion mystique, animé par les voyageurs qui viennent rendre hommage à ses saints."
 
- aga_tr_city_konya_non_muslim: "Mevlevi Lodge"
- aga_tr_city_konya_non_muslim_desc: "Konya was the home of Rumi and the Mevlevi Sufi order, whose lodge and tomb drew pilgrims, poets, and seekers from across the Islamic world. This right makes the town a center of mystical devotion, sustained by the travelers who come to honor its saints."
+ aga_tr_city_konya_non_muslim: "Le monastère des Mevlevis"
+ aga_tr_city_konya_non_muslim_desc: "Konya était la patrie de Rumi et de l’ordre soufi des Mevlevis, dont le monastère et le tombeau attiraient des pèlerins, des poètes et des chercheurs venus de tout le monde islamique. C’est ce qui fait de la ville un centre de dévotion mystique, animé par les voyageurs qui viennent rendre hommage à ses saints."
 
- aga_tr_city_kairouan_muslim: "Sacred City of the Maghreb"
- aga_tr_city_kairouan_muslim_desc: "Founded as the first Muslim city in North Africa, Kairouan was long regarded as holy, with its Great Mosque and its tradition of Maliki scholarship. This right establishes the town as the spiritual heart of the Maghreb, respected by the faithful far beyond its walls."
+ aga_tr_city_kairouan_muslim: "Ville sacrée du Maghreb"
+ aga_tr_city_kairouan_muslim_desc: "Fondée comme la première ville musulmane d’Afrique du Nord, Kairouan a longtemps été considérée comme sacrée, avec sa Grande Mosquée et sa tradition d’érudition malikite. Ce statut fait de la ville le cœur spirituel du Maghreb, respectée par les fidèles bien au-delà de ses remparts."
 
- aga_tr_city_kairouan_non_muslim: "Sacred City of the Maghreb"
- aga_tr_city_kairouan_non_muslim_desc: "Founded as the first Muslim city in North Africa, Kairouan was long regarded as holy, with its Great Mosque and its tradition of Maliki scholarship. This right establishes the town as the spiritual heart of the Maghreb, respected by the faithful far beyond its walls."
+ aga_tr_city_kairouan_non_muslim: "Ville sacrée du Maghreb"
+ aga_tr_city_kairouan_non_muslim_desc: "Fondée comme première ville musulmane d'Afrique du Nord, Kairouan a longtemps été considérée comme une ville sainte, avec sa Grande Mosquée et sa tradition d'érudition malikite. Ce statut fait de la ville le cœur spirituel du Maghreb, respectée par les fidèles bien au-delà de ses remparts."
 
- aga_tr_city_tlemcen: "Caravan Terminus"
- aga_tr_city_tlemcen_desc: "Tlemcen, capital of the Zayyanid dynasty, stood where caravans from the Sahara met the ships of the Mediterranean, and its markets handled goods flowing in both directions. This right makes the town a terminus of the western caravan routes, enriching its rulers and merchants."
+ aga_tr_city_tlemcen: "Terminus des caravanes"
+ aga_tr_city_tlemcen_desc: "Tlemcen, capitale de la dynastie des Zayyanides, se trouvait à la croisée des chemins entre les caravanes venues du Sahara et les navires de la Méditerranée, et ses marchés faisaient le commerce des marchandises circulant dans les deux sens. Ce statut fait de la ville un terminus des routes caravanières occidentales, enrichissant ses dirigeants et ses marchands."
 
- aga_tr_city_sijilmasa: "Gold Caravan Gate"
- aga_tr_city_sijilmasa_desc: "Sijilmasa lay on the northern edge of the Sahara, where the gold of West Africa was received from the camel caravans and sent on to Morocco and the Mediterranean. This right makes the town the gate through which Saharan gold enters the wider world."
+ aga_tr_city_sijilmasa: "Porte des caravanes d’or"
+ aga_tr_city_sijilmasa_desc: "Sijilmasa se trouvait à la lisière nord du Sahara, là où l’or d’Afrique de l’Ouest était réceptionné par les caravanes de chameaux avant d’être acheminé vers le Maroc et la Méditerranée. Ce privilège fait de la ville la porte par laquelle l’or saharien pénètre dans le reste du monde."
 
  # =============================================================
  # WEST AFRICA
  # =============================================================
- aga_tr_city_djenne: "Great Mud Mosque and River Port"
- aga_tr_city_djenne_desc: "Djenné rose on the Niger floodplain, where river traffic and caravan routes met, and its mud-brick Great Mosque became a symbol of Sahelian architecture and Islamic learning. This right unites the town's river commerce with its role as a center of faith and scholarship."
+ aga_tr_city_djenne: "La Grande Mosquée de terre crue et le port fluvial"
+ aga_tr_city_djenne_desc: "Djenné s'est développée dans la plaine inondable du Niger, au carrefour de la navigation fluviale et des routes caravanières, et sa Grande Mosquée en briques de terre crue est devenue un symbole de l'architecture sahélienne et de l'érudition islamique. Cette image illustre le lien entre le commerce fluvial de la ville et son rôle de centre de foi et d'érudition."
 
  # =============================================================
  # INDIA
  # =============================================================
- aga_tr_city_kozhikode: "Samudri's Harbor"
- aga_tr_city_kozhikode_desc: "Calicut was the seat of the Zamorin, whose open harbor welcomed Arab, Persian, Gujarati, and Chinese ships and shipped pepper across the Indian Ocean. This right grants the town a thriving foreign merchant quarter under the ruler's protection, at the heart of the spice trade."
+ aga_tr_city_kozhikode: "Le port de Samudri"
+ aga_tr_city_kozhikode_desc: "Calicut était le siège du Zamorin, dont le port ouvert accueillait des navires arabes, perses, gujaratis et chinois et expédiait du poivre à travers l'océan Indien. Ce privilège a permis à la ville de se doter d'un quartier marchand étranger florissant, placé sous la protection du souverain, au cœur du commerce des épices."
 
  # =============================================================
  # EAST ASIA
  # =============================================================
- aga_tr_city_nanjing: "Southern Capital"
- aga_tr_city_nanjing_desc: "Nanjing served as the first capital of the Ming dynasty and later as its secondary capital, and its shipyards built the great treasure fleets that sailed to the Indian Ocean. This right gives the town the standing of a southern imperial capital and the resources of a great port of the Yangtze."
+ aga_tr_city_nanjing: "Capitale du Sud"
+ aga_tr_city_nanjing_desc: "Nanjing fut la première capitale de la dynastie Ming, puis sa capitale secondaire ; c’est dans ses chantiers navals que furent construites les grandes flottes du trésor qui mirent le cap sur l’océan Indien. Ce statut confère à la ville celui d’une capitale impériale du Sud et les ressources d’un grand port du Yangtsé."
 
- aga_tr_city_hakata: "Gateway to Korea and China"
- aga_tr_city_hakata_desc: "Hakata was the port through which most Japanese trade with the Asian mainland passed, long ruled by merchants who dealt with Korean and Chinese traders. This right establishes the town as a gateway for continental goods, ideas, and diplomacy."
+ aga_tr_city_hakata: "Porte d'entrée vers la Corée et la Chine"
+ aga_tr_city_hakata_desc: "Hakata était le port par lequel transitait la majeure partie du commerce japonais avec le continent asiatique ; elle a longtemps été dirigée par des marchands qui faisaient affaire avec des commerçants coréens et chinois. Ce statut fait de la ville une porte d'entrée pour les marchandises, les idées et la diplomatie du continent."
 
- aga_tr_city_suzhou_fengyang: "Huai River Provisioning Charter"
- aga_tr_city_suzhou_fengyang_desc: "The Grand Canal and the Bian River linked the area to the grain-transport system. This grant is empowering local officials and merchants to maintain river landings, store grain, and provision passing troops and officials."
- 
- aga_tr_city_namgyeong: "Joseon Capital"
- aga_tr_city_namgyeong_desc: "Hanyang was chosen as capital of the Joseon dynasty, laid out according to Confucian principles and governed by an educated bureaucracy trained through the examination system. This right makes the town the administrative and scholarly heart of the realm."
+ aga_tr_city_suzhou_fengyang: "Charte d'approvisionnement de la rivière Huai"
+ aga_tr_city_suzhou_fengyang_desc: "Le Grand Canal et la rivière Bian reliaient la région au réseau de transport des céréales. Cette charte autorise les fonctionnaires et les marchands locaux à entretenir les débarcadères fluviaux, à stocker les céréales et à approvisionner les troupes et les fonctionnaires de passage."
+
+ aga_tr_city_namgyeong: "Capitale de la dynastie Joseon"
+ aga_tr_city_namgyeong_desc: "Hanyang fut choisie comme capitale de la dynastie Joseon ; elle fut aménagée selon les principes confucéens et gouvernée par une bureaucratie instruite, formée grâce au système des examens. Ce privilège fait de la ville le cœur administratif et intellectuel du royaume."
