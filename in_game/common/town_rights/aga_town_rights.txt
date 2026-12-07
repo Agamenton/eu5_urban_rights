@@ -5442,7 +5442,12 @@ aga_tr_city_portsmouth = {
     allow = {
         scope:target = {
             this = location:portsmouth
-            has_building = building_type:dry_dock
+            OR = {
+                has_building = building_type:dry_dock
+                has_building = building_type:shipyard
+                has_building = building_type:grand_shipyard
+                has_building = building_type:naval_base
+            }
         }
     }
     color = map_GBR
